@@ -1,4 +1,6 @@
-#   Akshat Vishwakarma
+<p align="center">
+  <h1><b>Akshat Pankaj Vishwakarma </b></h1>
+</p>
 
 <p align="center">
   <b>AI/ML Engineer in Progress • Full-Stack Developer • AI-Assisted Builder</b>
