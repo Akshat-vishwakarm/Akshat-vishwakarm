@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://fit-track-ai-lilac.vercel.app/">🚀 FitTrack AI</a> •
-  <a href="https://gene-guard-2-0-frontend-93hq.vercel.app/">🧬 GeneGuard</a> •
-  <a href="https://supply-guard-2-0.vercel.app/">📦 SecureSupply</a> •
-  <a href="https://www.linkedin.com/in/akshat-pankaj-vishwakarma-8a4246327">LinkedIn</a>•
+  <a href="https://fit-track-ai-lilac.vercel.app/">🚀 FitTrack AI</a>  •
+  <a href="https://gene-guard-2-0-frontend-93hq.vercel.app/">🧬 GeneGuard</a>  •
+  <a href="https://supply-guard-2-0.vercel.app/">📦 SecureSupply</a>  •
+  <a href="https://www.linkedin.com/in/akshat-pankaj-vishwakarma-8a4246327">LinkedIn</a>  •
   <a href="https://portfolio-ai-bice-sigma.vercel.app">Portfolio</a>
 </p>
 
